@@ -97,7 +97,7 @@ def ext(href, text, cls="btn"):
 # ---------- Home ----------
 home_body = f'''<section class="hero art">
   <div class="hero-grid">
-    <img src="assets/img/cover-all-not-fit-to-breed.png" width="1000" height="1365" alt="Cover of All Not Fit To Breed by Eddie Brooks">
+    <picture><source srcset="assets/img/cover-all-not-fit-to-breed.webp" type="image/webp"><img src="assets/img/cover-all-not-fit-to-breed.png" width="1000" height="1365" alt="Cover of All Not Fit To Breed by Eddie Brooks"></picture>
     <div class="hero-text">
       <h1>All Not Fit To Breed</h1>
       <p class="byline">by Eddie Brooks</p>
